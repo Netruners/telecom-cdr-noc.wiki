@@ -26,8 +26,9 @@ Welcome to the official **NetRunners** technical Wiki for the **Telecom CDR NOC*
 ## Team NetRunners & Ownership
 | Member | GitHub | Primary Ownership |
 |---|---|---|
+| **MohammadAmin Khademi** | `@amin-khademi` | Production VPS, Network/SSL/Nginx, Docker Monorepo, CI/CD, FastAPI REST API, Prometheus, Airflow & E2E Integration |
+
 | **Nikan Mafakheri** | `@nikanmafakheri` | Kafka Ingestion (`01_ingestion/`) & Spark Structured Streaming (`02_streaming/`) |
 | **Mehrdad Saljoughi** | `@mehrdad-saljoughi` | ClickHouse `v1.7` Storage (`04_storage/`), Reconciliation (`manage.py`), Reference Oracle & Grafana Dashboards |
 | **Seyed Ghasem (Amir) Masoudi** | `@amirsut07` | Spark Batch Processing, Quality Reporting & HDFS Silver Layer (`03_batch_reconcile/`) |
-| **MohammadAmin Khademi** | `@amin-khademi` | Production VPS, Network/SSL/Nginx, Docker Monorepo, CI/CD, FastAPI REST API, Prometheus, Airflow & E2E Integration |
 | **Amir Rafat** | `@amirrafat88-cloud` | API & Analytics Support |
